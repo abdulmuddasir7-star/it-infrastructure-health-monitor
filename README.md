@@ -1,6 +1,6 @@
 # IT Infrastructure & Network Health Monitor
 
-**Live Interactive App:** [Open Health Monitor](https://your-streamlit-link.streamlit.app)
+**Live Interactive App:** [Open Health Monitor](https://it-infrastructure-health-monitor-s6s4yej6gq6eq8wqsgcvad.streamlit.app/)
 
 An interactive IT operations dashboard built with Python and Streamlit to track network devices, server resource utilization, latency, and uptime SLAs.
 
